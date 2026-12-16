@@ -1,5 +1,7 @@
 # dsh-foxy
 
+> 🖥️ **免 DSH 启动版**：[下载 Foxy 桌面版](https://github.com/Kun-Fox/dsh-foxy/releases/latest)——把 DeepSeek Harness 与全部 6 个 Foxy 插件打成一个独立目录，解压双击 `Foxy.exe` 即用，不必单独安装 DSH；数据存在程序目录 `data\` 下。
+
 Foxy 是 DeepSeek Harness 的一个 **agent preset**：它把预设投影成该会话的系统提示词，并把记忆、平台、能力留给独立子插件。
 
 它**不是**另一个聊天应用，也没有自己的聊天面板/API。聊天使用 DSH 原生会话；左侧栏只保留一个 **Foxy** 入口，打开后用一个控制台标签页统一管理主设置和各子插件配置。
